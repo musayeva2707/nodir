@@ -397,7 +397,7 @@ fun DesignCardScreen(vm: StudioViewModel, onBack: () -> Unit, onEdit: () -> Unit
         topBar = {
             ZTopBar("Design card", onBack) {
                 IconButton({
-                    val text = "My Zargar design: ${d.current.name}. ${spec.metal} ${spec.fineness}, ${spec.itemType}, about ${fmt(spec.weightGMin)}–${fmt(spec.weightGMax)} g. Made with Zargar's AI studio."
+                    val text = "My nodir design: ${d.current.name}. ${spec.metal} ${spec.fineness}, ${spec.itemType}, about ${fmt(spec.weightGMin)}–${fmt(spec.weightGMax)} g. Made with nodir's AI studio."
                     ctx.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text), "Share design"))
                 }) { Icon(Icons.Rounded.Share, "Share") }
             }

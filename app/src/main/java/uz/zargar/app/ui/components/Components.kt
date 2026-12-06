@@ -253,7 +253,7 @@ fun StatusChip(text: String, kind: StatusKind) {
 fun Rating(rating: Double, count: Int, modifier: Modifier = Modifier) {
     Row(modifier.semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically) {
         if (count < 3) {
-            Tag("New on Zargar", Zc.GoldSoft, Zc.GoldText)
+            Tag("New on nodir", Zc.GoldSoft, Zc.GoldText)
         } else {
             Icon(Icons.Rounded.Star, contentDescription = null, tint = Zc.Gold, modifier = Modifier.size(16.dp))
             Spacer(Modifier.width(2.dp))

@@ -1,4 +1,4 @@
-# Zargar: custom jewelry app (Android prototype)
+# nodir: custom jewelry app (Android prototype)
 
 This prototype is written in Kotlin and Jetpack Compose, based on the *Custom Jewelry App: Product and Design Spec*.
 

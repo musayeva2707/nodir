@@ -1,5 +1,6 @@
 package uz.zargar.app.ui.onboarding
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -25,6 +26,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.res.painterResource
+import uz.zargar.app.R
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -53,10 +57,11 @@ fun SplashScreen(onDone: () -> Unit) {
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        ArtFor(ItemType.RING, Metal.YELLOW_GOLD, 0, 0, "Zargar logo", Modifier.size(120.dp))
-        Spacer(Modifier.height(20.dp))
-        Text("Zargar", style = Zt.Display.copy(fontSize = 44.sp), color = Color.White)
-        Spacer(Modifier.height(6.dp))
+        Image(
+            painterResource(R.drawable.logo_wordmark), "nodir",
+            Modifier.width(220.dp), colorFilter = ColorFilter.tint(Color.White),
+        )
+        Spacer(Modifier.height(16.dp))
         Text("Jewelry made for you", style = Zt.Body, color = Color.White.copy(alpha = 0.8f))
     }
 }
@@ -130,7 +135,7 @@ fun IntroScreen(onDone: () -> Unit) {
 fun RoleScreen(onPick: (Role) -> Unit) {
     Column(Modifier.fillMaxSize().padding(24.dp)) {
         Spacer(Modifier.height(48.dp))
-        Text("How will you use Zargar?", style = Zt.Title1)
+        Text("How will you use nodir?", style = Zt.Title1)
         Spacer(Modifier.height(6.dp))
         Text("You can switch any time in Profile.", style = Zt.BodySmall)
         Spacer(Modifier.height(24.dp))

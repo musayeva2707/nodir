@@ -86,7 +86,7 @@ object SampleData {
             deliversTo = setOf("Tashkent"),
             portfolioTags = setOf("classic", "heart", "gift", "initials"),
             prices = table(1.0, 0.9),
-            bio = "New on Zargar. Gift pieces with initials and small stones.",
+            bio = "New on nodir. Gift pieces with initials and small stones.",
         ),
         Master(
             id = "m6", name = "Otabek Ergashev", shop = "Fergana Forge", city = "Fergana", district = "Markaz",

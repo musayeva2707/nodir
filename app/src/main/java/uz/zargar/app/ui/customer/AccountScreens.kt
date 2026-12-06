@@ -114,7 +114,7 @@ fun OrderDetailScreen(id: String, onBack: () -> Unit, onChat: (String) -> Unit, 
                 KeyValue("Total", formatSom(o.total))
                 KeyValue("Paid", formatSom(o.paid))
                 KeyValue("Balance", formatSom(o.total - o.paid), valueColor = if (o.total > o.paid) Zc.Warning else Zc.Success)
-                if (o.custom) Text("Deposit is held by Zargar until you approve the final photos.", style = Zt.Caption)
+                if (o.custom) Text("Deposit is held by nodir until you approve the final photos.", style = Zt.Caption)
             }
         }
         Row(Modifier.fillMaxWidth().background(Zc.Surface).padding(16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -172,7 +172,7 @@ fun MasterChatScreen(masterId: String, onBack: () -> Unit) {
     LaunchedEffect(msgs.size) { list.animateScrollToItem(msgs.lastIndex) }
     Column(Modifier.fillMaxSize().imePadding()) {
         ZTopBar(m.shop, onBack)
-        Banner("Keep payments in Zargar. Your deposit is protected only here.", BannerKind.INFO, Modifier.padding(horizontal = 16.dp))
+        Banner("Keep payments in nodir. Your deposit is protected only here.", BannerKind.INFO, Modifier.padding(horizontal = 16.dp))
         LazyColumn(Modifier.weight(1f), state = list, contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             items(msgs) { msg ->
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = if (msg.mine) Arrangement.End else Arrangement.Start) {
@@ -476,9 +476,9 @@ fun ProfileScreen(
         ListRow("Language", session.language.label, Icons.Rounded.Language, { langOpen = true })
         ListRow("Help", null, Icons.AutoMirrored.Rounded.HelpOutline, {})
         Divider()
-        ListRow("Switch to master mode", "Sell your work on Zargar", Icons.Rounded.Handyman, onSwitchRole)
+        ListRow("Switch to master mode", "Sell your work on nodir", Icons.Rounded.Handyman, onSwitchRole)
         ListRow("Log out", null, Icons.AutoMirrored.Rounded.Logout, onLogout)
-        Text("Zargar prototype 0.1", style = Zt.Caption, modifier = Modifier.padding(16.dp))
+        Text("nodir prototype 0.1", style = Zt.Caption, modifier = Modifier.padding(16.dp))
     }
     if (langOpen) LanguageDialog(container) { langOpen = false }
 }

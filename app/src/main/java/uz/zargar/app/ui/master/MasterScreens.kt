@@ -92,7 +92,7 @@ fun MasterOrderDetailScreen(id: String, onBack: () -> Unit, onChat: () -> Unit) 
                 KeyValue("Total", formatSom(o.total))
                 KeyValue("Deposit received", formatSom(o.paid))
                 KeyValue("Your payout", formatSom((o.total * 0.9).toLong()))
-                Text("Zargar fee 10%. Paid out 3 days after delivery.", style = Zt.Caption)
+                Text("nodir fee 10%. Paid out 3 days after delivery.", style = Zt.Caption)
             }
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("Checklist", style = Zt.Title3, modifier = Modifier.weight(1f))
@@ -236,7 +236,7 @@ fun AddPieceScreen(onBack: () -> Unit) {
             ZTextField(weight, { weight = it }, "Weight, g", keyboardType = androidx.compose.ui.text.input.KeyboardType.Decimal)
             ZTextField(stones, { stones = it }, "Stones", placeholder = "Cubic zirconia 3 mm × 12")
             ZTextField(price, { price = it.filter(Char::isDigit) }, "Price, so'm", keyboardType = androidx.compose.ui.text.input.KeyboardType.Number,
-                helper = "Zargar fee 10%. You receive ${formatSom(((price.toLongOrNull() ?: 0) * 0.9).toLong())}.")
+                helper = "nodir fee 10%. You receive ${formatSom(((price.toLongOrNull() ?: 0) * 0.9).toLong())}.")
         }
         Box(Modifier.background(Zc.Surface).padding(16.dp)) { PrimaryButton("Publish", onBack, Modifier.fillMaxWidth(), enabled = title.isNotBlank() && price.isNotBlank()) }
     }
@@ -324,7 +324,7 @@ fun MasterProfileSettingsScreen(onPrices: () -> Unit, onShop: () -> Unit, onSwit
                 Rating(me.ratingAvg, me.ratingCount)
             }
         }
-        if (me.pro) Banner("Zargar Pro: promoted in matching, lower fees.", BannerKind.SUCCESS, Modifier.padding(horizontal = 16.dp))
+        if (me.pro) Banner("nodir Pro: promoted in matching, lower fees.", BannerKind.SUCCESS, Modifier.padding(horizontal = 16.dp))
         Row(Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text("Take custom orders", style = Zt.Body)

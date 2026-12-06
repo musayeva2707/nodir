@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Zargar"
+rootProject.name = "nodir"
 include(":app")
