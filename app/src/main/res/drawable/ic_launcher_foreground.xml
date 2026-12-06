@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A ring with a single stone: the Zargar mark -->
+    <path android:fillColor="#00000000" android:strokeColor="#B8862B" android:strokeWidth="5"
+        android:pathData="M54,40 m-17,20 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+    <path android:fillColor="#FFFFFF" android:strokeColor="#B8862B" android:strokeWidth="2"
+        android:pathData="M54,28 L62,36 L54,44 L46,36 Z" />
+</vector>
